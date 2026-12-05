@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "IaaS_docs"
-  site-url: "https://bthek1.github.io/IaaS_docs"
-  description: ""
+  title: IaaS_docs
+  site-url: https://bthek1.github.io/IaaS_docs
+  description: ''
   repo-branch: main
-  repo-url: "https://github.com/bthek1/IaaS_docs"
-
+  repo-url: https://github.com/bthek1/IaaS_docs
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
